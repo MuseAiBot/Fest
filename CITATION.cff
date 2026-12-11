@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Fest, please cite it as below."
+type: software
+title: Fest
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Fantasy Fest Key West 2026 - a full-volume look back at parade nights, wild costumes, real event footage, and the prize winners."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Fest"
+url: "https://museaibot.github.io/Fest/"
+license: MIT
+keywords:
+  - events
+  - recap
+  - fantasy-fest
+  - key-west
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
