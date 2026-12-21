@@ -2,7 +2,7 @@
 
 # Fest
 
-![Fest](assets/hero.svg)
+
 > Fantasy Fest Key West 2026 - a full-volume look back at parade nights, wild costumes, real event footage, and the prize winners.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
